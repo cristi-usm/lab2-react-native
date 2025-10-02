@@ -1,0 +1,60 @@
+{
+  "cats": [
+    {
+      "id": 1,
+      "img": "pisica1.jpg",
+      "key": "abc1",
+      "description": "Pisica draguta",
+      "vote": true
+    },
+    {
+      "id": 2,
+      "img": "pisica2.jpg",
+      "key": "abc2",
+      "description": "Pisica draguta",
+      "vote": true
+    },
+    {
+      "id": 3,
+      "img": "pisica3.jpg",
+      "key": "abc3",
+      "description": "Pisica draguta",
+      "vote": true
+    },
+    {
+      "id": 4,
+      "img": "pisica4.jpg",
+      "key": "abc4",
+      "description": "Pisica draguta",
+      "vote": true
+    },
+    {
+      "id": 5,
+      "img": "pisica5.jpg",
+      "key": "abc5",
+      "description": "Pisica draguta",
+      "vote": true
+    },
+    {
+      "id": 6,
+      "img": "pisica6.jpg",
+      "key": "abc6",
+      "description": "Pisica draguta",
+      "vote": true
+    },
+    {
+      "id": 7,
+      "img": "pisica7.jpg",
+      "key": "abc7",
+      "description": "Pisica draguta",
+      "vote": true
+    },
+    {
+      "id": 8,
+      "img": "pisica8.jpg",
+      "key": "abc8",
+      "description": "Pisica draguta",
+      "vote": true
+    }
+  ]
+}
