@@ -1,22 +1,22 @@
-import {TouchableOpacity, View} from "react-native";
-import {Image} from "react-native/Libraries/Animated/AnimatedExports";
+import {TouchableOpacity, View, StyleSheet} from "react-native";
+import {Image} from "react-native";
 
 export default function Pereche({first,second,pickFunction}){
     return(
         <View style={styles.container}>
-            <TouchableOpacity onPress={()=>pickFunction(first)}>
-                <Image source={`./images/${first.img}`} styles={styles.image}/>
+            <TouchableOpacity onPress={()=>pickFunction(second,first)}>
+                <Image source={require('./images/pisica1.jpg')} style={styles.img}/>
             </TouchableOpacity>
 
-            <TouchableOpacity onPress={()=>pickFunction(second)}>
-                <Image source={`./images/${second.img}`} styles={styles.image}/>
+            <TouchableOpacity onPress={()=>pickFunction(first,second)}>
+                <Image source={require('./images/pisica1.jpg')} style={styles.img}/>
             </TouchableOpacity>
         </View>
     )
 }
 const styles = StyleSheet.create({
     img: {
-        width: '100%',
+        width: 150,
         height: 150
     },
     container: {

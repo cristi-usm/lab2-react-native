@@ -4,12 +4,13 @@ import CATS from "./cats.json"
 import {useMemo, useState} from "react";
 import Pereche from "./Pereche";
 
-export default function App(factory) {
+export default function App() {
   const [player, setPlayer] = useState("");
-  const cats = useMemo(() => CATS.cats.map(c => c), []);
+  const cats = useMemo(() => CATS.cats.map(cat => cat), []);
   const [startGame,setStartGame] = useState(false)
   const [winnerCats,setWinnerCats] = useState([])
   const [pairs, setPairs] = useState([0,1])
+  const [history, setHistory] = useState([])
 
   function startTheGame(){
     if (player === "") return;
@@ -17,22 +18,31 @@ export default function App(factory) {
     setWinnerCats([...cats])
   }
   function showResult(){
-    return true;
+
+    return (
+        <View style={styles.container}>
+          localStorage.
+        </View>
+    );
   }
-  function handlePick(winner){
-    const arr = winnerCats.filter(c => c.id !== winner.id)
+  function handlePick(looser,winner){
+    const arr = winnerCats.filter(cat => cat.id !== looser.id)
+    setHistory(prev => [...prev,`Ai ales pisica cu id-ul ${winner.id}, a pierdut pisica cu id-ul ${looser.id}`]);
     setWinnerCats(arr);
-    if(winnerCats.length > 1){
-      pairs[0] = Math.floor(Math.random() * winnerCats.length);
-      pairs[1] = Math.floor(Math.random() * winnerCats.length);
-      setPairs(pairs);
+    let i1,i2;
+    if(arr.length > 1){
+      do {
+        i1 = Math.floor(Math.random() * arr.length);
+        i2 = Math.floor(Math.random() * arr.length);
+      }while(i1!==i2)
+      setPairs([i1,i2]);
     }
   }
   if(!startGame){
       return (
         <View style={styles.container}>
           <Text>Introduceti Numele si Prenumele</Text>
-          <TextInput placeholder={"Nume Prenume"} value={player} onChangeText={(e)=>setPlayer(e.target.value)} />
+          <TextInput placeholder={"Nume Prenume"} value={player} onChangeText={(text)=>setPlayer(text)} />
           <Button title={"Incepem"} onPress={() => startTheGame()}/>
         </View>
       );
@@ -43,15 +53,15 @@ export default function App(factory) {
         { winnerCats.length === 1 ?
             (<View>
               <Text>Ai finisat!</Text>
-              <Text>A castigat: {winnerCats[0].description}</Text>
-              <Button title={"Vezi rezultat"} onPress={()=>showResult()}/>
+              <Button title={"Vezi rezultat"} onPress={()=>{
+                localStorage.setItem(`${player}`, JSON.stringify(history))
+                showResult()}}/>
             </View>)
             :
-            (<Pereche first={pairs[0]} second={pairs[1]} pickFunction={handlePick}/>)
+            (<Pereche first={winnerCats[pairs[0]]} second={winnerCats[pairs[1]]} pickFunction={handlePick}/>)
         }
       </View>
   )
-
 }
 
 const styles = StyleSheet.create({
