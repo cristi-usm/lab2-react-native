@@ -1,4 +1,4 @@
-import {TouchableOpacity, View, StyleSheet} from "react-native";
+import {TouchableOpacity, View, StyleSheet, Text} from "react-native";
 import {Image} from "react-native";
 
 export default function Pereche({first,second,pickFunction}){
@@ -7,7 +7,7 @@ export default function Pereche({first,second,pickFunction}){
             <TouchableOpacity onPress={()=>pickFunction(second,first)}>
                 <Image source={first.source} style={styles.img}/>
             </TouchableOpacity>
-
+                <Text>Alege cel mai dragut</Text>
             <TouchableOpacity onPress={()=>pickFunction(first,second)}>
                 <Image source={second.source} style={styles.img}/>
             </TouchableOpacity>
@@ -16,8 +16,8 @@ export default function Pereche({first,second,pickFunction}){
 }
 const styles = StyleSheet.create({
     img: {
-        width: 150,
-        height: 150
+        width: 400,
+        height: 400
     },
     container: {
         width: '100%',
