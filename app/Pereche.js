@@ -5,11 +5,11 @@ export default function Pereche({first,second,pickFunction}){
     return(
         <View style={styles.container}>
             <TouchableOpacity onPress={()=>pickFunction(second,first)}>
-                <Image source={require('./images/pisica1.jpg')} style={styles.img}/>
+                <Image source={first.source} style={styles.img}/>
             </TouchableOpacity>
 
             <TouchableOpacity onPress={()=>pickFunction(first,second)}>
-                <Image source={require('./images/pisica1.jpg')} style={styles.img}/>
+                <Image source={second.source} style={styles.img}/>
             </TouchableOpacity>
         </View>
     )
