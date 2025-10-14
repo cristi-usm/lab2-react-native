@@ -4,6 +4,7 @@ import CATS from "./cats.json"
 import {useMemo, useState} from "react";
 import Pereche from "./Pereche";
 import AsyncStorage from "@react-native-async-storage/async-storage";
+import Bracket from "./Bracket";
 
 const IMG = {
   'pisica1.jpg': require('./images/pisica1.jpg'),
@@ -26,6 +27,7 @@ export default function App() {
   const [forNextRound,setForNextRound] = useState([])
   const [pairs, setPairs] = useState([0,1])
   const [history, setHistory] = useState([])
+  const [bracketHistory, setBracketHistory] = useState([...cats])
   const [showResults, setShowResults] = useState(false);
   const [allResults, setAllResults] = useState({});
 
@@ -37,6 +39,7 @@ export default function App() {
     setPairs([0,1]);
     setShowResults(false);
     setHistory([]);
+    setBracketHistory([...cats]);
   }
   const savePlayerResult = async (playerName, winnerObj, historyArr) => {
     try {
@@ -73,6 +76,7 @@ export default function App() {
 
   function handlePick(looser,winner){
     setHistory(prev => [...prev,`Ai ales pisica cu id-ul ${winner.id}, a pierdut pisica cu id-ul ${looser.id}`]);
+    setBracketHistory(prev=>[...prev,winner]);
     const nextRoundLocal = [...forNextRound, winner];
     if (pairs[1] + 2 < winnerCats.length) {
       setForNextRound(nextRoundLocal);
@@ -110,6 +114,11 @@ export default function App() {
         <View style={[styles.container, styles.containerResult]}>
           <ScrollView style={styles.scrollViewStyle}
           contentContainerStyle={styles.contentContainer}>
+            {bracketHistory.length >= 15 && (<>
+                <Text>Pentru player {player}:</Text>
+                <Bracket bracketHistory={bracketHistory} />
+                </>
+            )}
             {result.length===0 ? (<Text>Nimic</Text>)
                 :(result.map(([name,data])=> (
                   <View key={name} style={styles.card}>
@@ -125,7 +134,7 @@ export default function App() {
                     ))
                 )}
           </ScrollView>
-          <TouchableOpacity style={[styles.btnSecondary, { marginTop: 12 }]} activeOpacity={0.8} onPress={() => { setShowResults(false); setStartGame(false); setPlayer("") }}>
+          <TouchableOpacity style={[styles.btnSecondary, { marginTop: 12 }]} activeOpacity={0.8} onPress={() => { setShowResults(false); setStartGame(false)}}>
             <Text style={styles.btnSecondaryText}>Inapoi la START</Text>
           </TouchableOpacity>
         </View>
@@ -162,7 +171,7 @@ const styles = StyleSheet.create({
     backgroundColor: '#a8b2d1',
     alignItems: 'center',
     justifyContent: 'center',
-    padding: 16,
+    padding: 5,
   },
   input: {
     backgroundColor: '#fff',
