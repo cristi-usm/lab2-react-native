@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "Labrador Retriever",
+    "description": "Un câine prietenos și jucăuș, perfect pentru familii."
+  },
+  {
+    "id": 2,
+    "name": "Husky Siberian",
+    "description": "Energic, inteligent și iubitor de aventură."
+  },
+  {
+    "id": 3,
+    "name": "Beagle",
+    "description": "Curios, blând și prietenos cu copiii."
+  },
+  {
+    "id": 4,
+    "name": "Golden Retriever",
+    "description": "Cunoscut pentru loialitate și inteligență."
+  },
+  {
+    "id": 5,
+    "name": "Bulldog Englez",
+    "description": "Calm, cu personalitate puternică și afectuos."
+  },
+  {
+    "id": 6,
+    "name": "Pomeranian",
+    "description": "Mic, energic și adorabil, perfect pentru apartament."
+  },
+  {
+    "id": 7,
+    "name": "Dalmatian",
+    "description": "Elegant, cu energie mare și o personalitate curajoasă."
+  },
+  {
+    "id": 8,
+    "name": "Boxer",
+    "description": "Prietenos, energic și protector cu familia."
+  },
+  {
+    "id": 9,
+    "name": "Shiba Inu",
+    "description": "Independent, agil și adorat pentru expresia feței."
+  },
+  {
+    "id": 10,
+    "name": "Chihuahua",
+    "description": "Mic, energic și curajos, ideal pentru iubitorii de câini mici."
+  }
+]
