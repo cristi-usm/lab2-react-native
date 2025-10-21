@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Câine",
+    "description": "Un prieten loial și energic.",
+    "image": "dog.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Pisică",
+    "description": "Elegantă, independentă și jucăușă.",
+    "image": "cat.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Papagal",
+    "description": "Colorat și comunicativ.",
+    "image": "bird.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Pește",
+    "description": "Liniștit și fascinant de privit.",
+    "image": "fish.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Hamster",
+    "description": "Mic și adorabil, perfect pentru spații mici.",
+    "image": "hamster.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Iepure",
+    "description": "Blând și pufos, cu urechi lungi.",
+    "image": "rabbit.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Broască țestoasă",
+    "description": "Lentă, dar înțeleaptă.",
+    "image": "turtle.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Șoarece",
+    "description": "Mic și curios.",
+    "image": "mouse.jpg"
+  }
+]
