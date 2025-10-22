@@ -1,0 +1,50 @@
+[
+    {
+        "id": "1",
+        "name": "Apple",
+        "file": "apple.jpg",
+        "description": "Sweet and crunchy fruit, good for a healthy snack."
+    },
+    {
+        "id": "2",
+        "name": "Strawberry",
+        "file": "strawberry.webp",
+        "description": "Juicy red berry with a sweet taste."
+    },
+    {
+        "id": "3",
+        "name": "Blueberry",
+        "file": "blueberry.jpg",
+        "description": "Small blue fruit, sweet and full of vitamins."
+    },
+    {
+        "id": "4",
+        "name": "Banana",
+        "file": "banana.webp",
+        "description": "Soft yellow fruit, rich in energy and potassium."
+    },
+    {
+        "id": "5",
+        "name": "Mango",
+        "file": "mango.png",
+        "description": "Tropical fruit with a sweet and fresh taste."
+    },
+    {
+        "id": "6",
+        "name": "Watermelon",
+        "file": "watermelon.jpg",
+        "description": "Big red fruit, fresh and full of water."
+    },
+    {
+        "id": "7",
+        "name": "Orange",
+        "file": "orange.webp",
+        "description": "Citrus fruit with a sweet and sour flavor."
+    },
+    {
+        "id": "8",
+        "name": "Raspberry",
+        "file": "raspberry.jpg",
+        "description": "Soft red berry with a sweet and light sour taste."
+    }
+]
