@@ -1,0 +1,8 @@
+[
+  { "id": "1", "name": "Ghetari", "description": "Un peisaj cu ghetari frigurosi" },
+  { "id": "2", "name": "Munti", "description": "Privelistea de sus nu se compara" },
+  { "id": "3", "name": "Lacul Verde", "description": "Lac liniștit care reflectă brazii" },
+  { "id": "4", "name": "Apus", "description": "Rosu sangeriu pe cer" },
+  { "id": "5", "name": "Mare", "description": "Vantul care idie prin valurile marii" },
+  { "id": "6", "name": "Aurora polara", "description": "Cerul verde al Laponiei" }
+]
