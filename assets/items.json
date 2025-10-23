@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1",
+    "name": "Mămăligă",
+    "description": "Clasică și simplă, mămăliga e sufletul mesei românești, servită cu brânză, smântână sau tocăniță.",
+    "image": "../assets/images/mamaliga.webp"
+  },
+  {
+    "id": "2",
+    "name": "Friptură",
+    "description": "Carne rumenită la perfecție, suculentă și aromată — gustul tradițional de duminică.",
+    "image": "../assets/images/friptura.jpg"
+  },
+  {
+    "id": "3",
+    "name": "Sarmale",
+    "description": "Împachetate în foi de varză și umplute cu carne și orez, sarmalele sunt nelipsite la orice sărbătoare.",
+    "image": "../assets/images/sarmale.webp"
+  },
+  {
+    "id": "4",
+    "name": "Plăcintă",
+    "description": "Delicate și fragede, plăcintele pot fi dulci sau sărate — un desert sau prânz de neuitat.",
+    "image": "../assets/images/placinta.jpg"
+  },
+  {
+    "id": "5",
+    "name": "Ciorbă de miel",
+    "description": "Acrită ușor și plină de gust, ciorba de miel e preferata sărbătorilor de Paște.",
+    "image": "../assets/images/ciorbamiel.jpg"
+  },
+  {
+    "id": "6",
+    "name": "Zeamă",
+    "description": "Un preparat moldovenesc ușor și aromat, cu legume proaspete și carne fragedă de pasăre.",
+    "image": "../assets/images/zeama.webp"
+  },
+  {
+    "id": "7",
+    "name": "Răcitură",
+    "description": "Mâncare rece și gelatinoasă, pregătită din carne fiartă și usturoi, ideală iarna.",
+    "image": "../assets/images/racitura.webp"
+  },
+  {
+    "id": "8",
+    "name": "Pește",
+    "description": "Proaspăt, fript sau prăjit, peștele aduce gustul ușor al verii și al meselor la malul apei.",
+    "image": "../assets/images/peste.jpg"
+  },
+  {
+    "id": "9",
+    "name": "Colțunași",
+    "description": "Umpluți cu brânză, vișine sau cartofi — colțunașii sunt desertul copilăriei moldovenești.",
+    "image": "../assets/images/coltunasi.jpg"
+  },
+  {
+    "id": "10",
+    "name": "Miel",
+    "description": "Friptura de miel e nelipsită la sărbători — fragedă, suculentă și plină de aromă.",
+    "image": "../assets/images/miel.jpg"
+  }
+]
