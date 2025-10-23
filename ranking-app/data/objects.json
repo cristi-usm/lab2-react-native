@@ -1,0 +1,39 @@
+[
+  {
+    "id": 1,
+    "name": "Pizza",
+    "description": "Pizza clasică cu sos de roșii, mozzarella și busuioc proaspăt. O combinație perfectă de gusturi italiene autentice.",
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400&h=400&fit=crop"
+  },
+  {
+    "id": 2,
+    "name": "Sushi",
+    "description": "Sushi tradițional japonez cu pește proaspăt și orez condimentat. O experiență culinară rafinată și delicioasă.",
+    "image": "https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=400&h=400&fit=crop"
+  },
+  {
+    "id": 3,
+    "name": "Burger",
+    "description": "Burger cu carne de vită, brânză cheddar, salată, roșii și sos special. O combinație perfectă de gusturi americane.",
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&h=400&fit=crop"
+  },
+  {
+    "id": 4,
+    "name": "Pasta",
+    "description": "Paste cremoase cu bacon, ou și parmezan. O rețetă italiană autentică cu gust bogat și savuros.",
+    "image": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=400&h=400&fit=crop"
+  },
+  {
+    "id": 5,
+    "name": "Tacos",
+    "description": "Tortilla cu carne condimentată, legume proaspete și sosuri picante. Gusturi autentice mexicane pline de savoare.",
+    "image": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?w=400&h=400&fit=crop"
+  },
+  {
+    "id": 6,
+    "name": "Ramen",
+    "description": "Supă cu tăiței, carne și legume în sos bogat. O experiență culinară reconfortantă și plină de gust.",
+    "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=400&h=400&fit=crop"
+  }
+]
+
