@@ -1,5 +1,6 @@
 {
   "expo": {
+    "entryPoint": "expo-router/entry",
     "name": "Choice",
     "slug": "Choice",
     "version": "1.0.0",
