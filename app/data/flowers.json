@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Trandafir",
+    "description": "Floare clasică, simbol al iubirii.",
+    "image": "https://images.pexels.com/photos/1048273/pexels-photo-1048273.jpeg"
+  },
+  {
+    "id": 2,
+    "name": "Lalea",
+    "description": "Floare elegantă, simbol al primăverii.",
+    "image": "https://images.pexels.com/photos/1048273/pexels-photo-1048273.jpeg"
+  },
+  {
+    "id": 3,
+    "name": "Orhidee",
+    "description": "Floare exotică, rafinată.",
+    "image": "https://images.pexels.com/photos/1048273/pexels-photo-1048273.jpeg"
+  },
+  {
+    "id": 4,
+    "name": "Margaretă",
+    "description": "Floare simplă, veselă.",
+    "image": "https://images.pexels.com/photos/1048273/pexels-photo-1048273.jpeg"
+  },
+  {
+    "id": 5,
+    "name": "Violeta",
+    "description": "Floare mică și delicată.",
+    "image": "https://images.pexels.com/photos/1048273/pexels-photo-1048273.jpeg"
+  },
+  {
+    "id": 6,
+    "name": "Garoafă",
+    "description": "Floare parfumată, clasică.",
+    "image": "https://images.pexels.com/photos/1048273/pexels-photo-1048273.jpeg"
+  },
+  {
+    "id": 7,
+    "name": "Crizantemă",
+    "description": "Floare frumoasă de toamnă.",
+    "image": "https://images.pexels.com/photos/1048273/pexels-photo-1048273.jpeg"
+  },
+  {
+    "id": 8,
+    "name": "Hibiscus",
+    "description": "Floare tropicală, colorată.",
+    "image": "https://images.pexels.com/photos/1048273/pexels-photo-1048273.jpeg"
+  }
+]
