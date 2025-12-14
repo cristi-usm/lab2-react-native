@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "lab3-react-native",
+    "slug": "lab3-react-native",
+    "scheme": "kathiusha",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
