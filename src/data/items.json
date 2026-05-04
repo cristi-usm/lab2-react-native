@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "JavaScript",
+    "description": "Limbajul web prin excelență. Rulează în browser, pe server cu Node.js și pe mobil cu React Native. Sintaxă flexibilă, ecosistem uriaș.",
+    "image": "item1"
+  },
+  {
+    "id": 2,
+    "name": "Python",
+    "description": "Sintaxă curată și citibilă. Dominant în AI/ML, data science, automatizare și backend. Cel mai bun limbaj pentru începători.",
+    "image": "item2"
+  },
+  {
+    "id": 3,
+    "name": "TypeScript",
+    "description": "JavaScript cu tipuri statice. Detectează erori la compilare, autocomplete excelent în IDE, ideal pentru proiecte mari.",
+    "image": "item3"
+  },
+  {
+    "id": 4,
+    "name": "Rust",
+    "description": "Performanță de C++, dar cu siguranță garantată la compilare. Fără garbage collector. Cel mai iubit limbaj pe StackOverflow.",
+    "image": "item4"
+  },
+  {
+    "id": 5,
+    "name": "Go",
+    "description": "Creat de Google. Sintaxă simplă, concurență prin goroutines, compilare rapidă. Excelent pentru backend și microservicii.",
+    "image": "item5"
+  },
+  {
+    "id": 6,
+    "name": "C#",
+    "description": "Limbajul ecosistemului .NET de la Microsoft. Folosit pentru aplicații enterprise, jocuri în Unity și aplicații desktop.",
+    "image": "item6"
+  },
+  {
+    "id": 7,
+    "name": "Java",
+    "description": "\"Write once, run anywhere\". Stabil, matur, dominant în enterprise și Android. JVM-ul rulează zeci de alte limbaje.",
+    "image": "item7"
+  },
+  {
+    "id": 8,
+    "name": "Swift",
+    "description": "Limbajul oficial Apple pentru iOS și macOS. Sintaxă modernă, sigură și expresivă. A înlocuit Objective-C.",
+    "image": "item8"
+  }
+]
