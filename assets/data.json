@@ -1,0 +1,53 @@
+{
+  "title": "Cel mai bun limbaj de programare",
+  "items": [
+    {
+      "id": 1,
+      "name": "JavaScript",
+      "description": "Limbajul web prin excelență, rulează în browser și pe server (Node.js).",
+      "image": "javascript"
+    },
+    {
+      "id": 2,
+      "name": "Python",
+      "description": "Limbaj versatil, popular pentru data science, AI și scripting.",
+      "image": "python"
+    },
+    {
+      "id": 3,
+      "name": "TypeScript",
+      "description": "JavaScript cu tipuri statice, dezvoltat de Microsoft.",
+      "image": "typescript"
+    },
+    {
+      "id": 4,
+      "name": "Rust",
+      "description": "Limbaj de sistem axat pe siguranța memoriei și performanță.",
+      "image": "rust"
+    },
+    {
+      "id": 5,
+      "name": "Go",
+      "description": "Limbaj compilat, simplu și rapid, dezvoltat de Google.",
+      "image": "go"
+    },
+    {
+      "id": 6,
+      "name": "C++",
+      "description": "Limbaj de sistem cu performanță ridicată, OOP și template-uri.",
+      "image": "cpp"
+    },
+    {
+      "id": 7,
+      "name": "Java",
+      "description": "Limbaj OOP portabil, folosit larg în întreprinderi și Android.",
+      "image": "java"
+    },
+    {
+      "id": 8,
+      "name": "Kotlin",
+      "description": "Limbaj modern interoperabil cu Java, oficial pentru Android.",
+      "image": "kotlin"
+    }
+  ]
+}
