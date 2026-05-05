@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "JavaScript",
+    "description": "The language of the web. Runs everywhere, breaks everywhere.",
+    "image": "https://img.icons8.com/color/200/javascript--v1.png"
+  },
+  {
+    "id": 2,
+    "name": "Python",
+    "description": "Simple syntax, powerful libraries. Snake that rules the world.",
+    "image": "https://img.icons8.com/color/200/python--v1.png"
+  },
+  {
+    "id": 3,
+    "name": "Java",
+    "description": "Write once, run anywhere. Verbose but reliable.",
+    "image": "https://img.icons8.com/color/200/java-coffee-cup-logo--v1.png"
+  },
+  {
+    "id": 4,
+    "name": "Cpp",
+    "description": "I just love spending hours compiling. It's my meditation.",
+    "image": "https://img.icons8.com/color/200/c-plus-plus-logo.png"
+  },
+  {
+    "id": 5,
+    "name": "Go",
+    "description": "Fast, simple, and made by Google. Gophers unite!",
+    "image": "https://img.icons8.com/color/200/golang.png"
+  },
+  {
+    "id": 6,
+    "name": "Ruby",
+    "description": "Optimized for developer happiness. Rails made it famous.",
+    "image": "https://img.icons8.com/color/200/ruby-programming-language.png"
+  },
+  {
+    "id": 7,
+    "name": "PHP",
+    "description": "Powers most of the web. Hypertext Preprocessor recursive.",
+    "image": "https://img.icons8.com/offices/200/php-logo.png"
+  },
+  {
+    "id": 8,
+    "name": "C",
+    "description": "The mother of all languages. Close to the metal since 1972.",
+    "image": "https://img.icons8.com/color/200/c-programming.png"
+  }
+]
