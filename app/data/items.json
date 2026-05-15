@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1",
+    "name": "Pizza",
+    "description": "Pizza clasică cu cașcaval, sos de roșii și toppinguri.",
+    "image": "pizza.jpg"
+  },
+  {
+    "id": "2",
+    "name": "Burger",
+    "description": "Burger gustos cu carne, cașcaval, legume și sos.",
+    "image": "burger.jpg"
+  },
+  {
+    "id": "3",
+    "name": "Sushi",
+    "description": "Preparat japonez cu orez, pește și legume.",
+    "image": "sushi.jpg"
+  },
+  {
+    "id": "4",
+    "name": "Kebab",
+    "description": "Kebab suculent cu carne, legume și sos delicios.",
+    "image": "kebab.jpg"
+  },
+  {
+    "id": "5",
+    "name": "Tacos",
+    "description": "Preparat mexican cu tortilla, carne și legume.",
+    "image": "tacos.jpg"
+  },
+  {
+    "id": "6",
+    "name": "Ramen",
+    "description": "Supă japoneză cu tăiței, ou și carne.",
+    "image": "ramen.jpg"
+  },
+  {
+    "id": "7",
+    "name": "Steak",
+    "description": "Friptură suculentă gătită la grătar.",
+    "image": "steak.jpg"
+  },
+  {
+    "id": "8",
+    "name": "Pancakes",
+    "description": "Clătite pufoase servite cu sirop și fructe.",
+    "image": "pancakes.jpg"
+  }
+]
