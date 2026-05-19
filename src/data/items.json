@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1",
+    "name": "Porsche 911",
+    "description": "O icoană a mașinilor sport, faimoasă pentru designul atemporal și motorul amplasat în spate care oferă o dinamică de condus inconfundabilă.",
+    "image": "../../assets/Porsche-911_Carrera_GTS-2025-thb.jpg"
+  },
+  {
+    "id": "2",
+    "name": "Ferrari F8 Tributo",
+    "description": "Un tribut adus excelenței motoarelor V8 de la Ferrari, oferind performanțe uluitoare și un design aerodinamic spectaculos.",
+    "image": "../../assets/Ferrari-F8_Tributo-2020-thb.jpg"
+  },
+  {
+    "id": "3",
+    "name": "Lamborghini Huracan",
+    "description": "O bestie motorizată de un V10 aspirat natural, ce impresionează prin sunetul feroce și formele agresive, tăioase.",
+    "image": "../../assets/Lamborghini-Huracan_Evo_Spyder-2019-thb.jpg"
+  },
+  {
+    "id": "4",
+    "name": "McLaren 720S",
+    "description": "Un supercar britanic definit de inovație tehnologică, ultra-ușor și extrem de rapid datorită aerodinamicii sale avansate.",
+    "image": "../../assets/McLaren-GTS-2024-thb.jpg"
+  },
+  {
+    "id": "5",
+    "name": "Bugatti Chiron",
+    "description": "Apogeul ingineriei hiper-mașinilor, dotat cu un motor W16 quad-turbo ce dezvoltă peste 1500 CP și atinge viteze amețitoare.",
+    "image": "../../assets/Bugatti-Chiron-2017-thb.jpg"
+  },
+  {
+    "id": "6",
+    "name": "Aston Martin DB11",
+    "description": "Eleganță pură britanică combinată cu performanță brută, un Grand Tourer ce oferă lux desăvârșit și un motor V12 rafinat.",
+    "image": "../../assets/Aston_Martin-DB12-2024-thb.jpg"
+  },
+  {
+    "id": "7",
+    "name": "Audi R8",
+    "description": "Supercar-ul de zi cu zi, cu motor V10 și tracțiune integrală Quattro, oferind fiabilitate, confort și performanțe remarcabile.",
+    "image": "../../assets/Audi-R8_Spyder-2019-thb.jpg"
+  },
+  {
+    "id": "8",
+    "name": "Nissan GT-R",
+    "description": "Godzilla! Un titan japonez care sfidează mașinile europene exotice cu ajutorul unui sistem avansat de tracțiune integrală și un V6 bi-turbo letal.",
+    "image": "../../assets/Nissan-GT-R-2024-thb.jpg"
+  }
+]
